@@ -1,0 +1,28 @@
+submission:
+  track: "Track 1 — Data & AI Challenge"
+  hackathon: "India Runs 2026 · Redrob AI × Hack2Skill"
+  role_targeted: "Senior AI Engineer — Founding Team"
+
+ai_methods:
+  - "TF-IDF Semantic Similarity (cosine similarity between JD and candidate profiles)"
+  - "Multi-signal Weighted Scoring (title, skills, YoE, narrative)"
+  - "Intelligent Gate Filters (services-only, CV/speech, non-technical)"
+  - "Rare Skill Detection (ColBERT, bi-encoder, hybrid retrieval)"
+  - "Claude LLM Reasoning via Anthropic API (top-50 candidates)"
+  - "Location-aware multiplier scoring"
+
+performance:
+  candidates_processed: 100000
+  processing_time_seconds: 4.36
+  peak_ram_mb: 300
+  mandatory_external_dependencies: 0
+
+sandbox_link: "https://YOUR-APP-NAME.streamlit.app"  # ← Replace after deploy
+
+files:
+  - app.py
+  - ranker_ai.py
+  - requirements.txt
+  - ranked_candidates.csv
+  - submission_metadata.yaml
+  - README.md

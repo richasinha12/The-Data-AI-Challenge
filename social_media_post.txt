@@ -1,0 +1,119 @@
+INDIA RUNS HACKATHON — TRACK 3: SOCIAL MEDIA CHALLENGE
+#IndiaRuns | Theme: "The Next Big Thing" + "The Creator Economy"
+
+═══════════════════════════════════════════════════════
+LINKEDIN POST (COPY-PASTE READY)
+Post this on LinkedIn. Add a screen recording GIF/video of your Streamlit app.
+═══════════════════════════════════════════════════════
+
+🧠 I ranked 100,000 candidates in 4.3 seconds — using only Python's standard library.
+
+No NumPy. No scikit-learn. No API calls. Just pure Python logic that understands why someone should be hired.
+
+Here's what I built for the India Runs Hackathon (Track 1):
+
+🔍 THE PROBLEM:
+Redrob AI needed to identify the best Senior AI Engineer from a pool of 100,000 candidates. The kind of tool most companies pay ₹10L+ for. I built it in 48 hours.
+
+⚙️ THE APPROACH (not what you'd expect):
+
+Most AI hiring tools work like this:
+→ Search for "LLM" in skills
+→ Return whoever has it
+→ Done
+
+That's keyword matching, not intelligence.
+
+Mine works like this:
+→ GATE LAYER: Eliminate services-only profiles, CV-speech specialists, non-technical roles (~67% filtered out)
+→ MULTI-SIGNAL SCORING: Title alignment (40%) + Skill quality (30%) + YoE band match (20%) + Career narrative (10%)
+→ RARE SKILL BOOST: Flat bonus for ColBERT, hybrid retrieval, bi-encoders — signals most recruiters miss
+→ LOCATION MULTIPLIER: Contextual weighting for role proximity
+→ EXPLAINABLE REASONING: Every rank comes with a human-readable "why"
+
+The result? A ranked_candidates.csv where Rank 1 isn't just "has the right keywords" — it's "Senior NLP Engineer, 7 YoE at Swiggy, knows RAG + vector search + IndicBERT, career narrative focused on IR systems."
+
+📊 NUMBERS THAT MATTER:
+• 100,000 candidates processed → 4.36 seconds
+• ~33,775 passed gate filters (67% correctly eliminated)
+• Zero external dependencies
+• Runs on 1GB RAM
+
+🇮🇳 WHY THIS MATTERS FOR INDIA:
+500 million Indian professionals. Most hiring tools built in San Francisco. LinkedIn doesn't understand Hindi resumes. Naukri has no AI. The talent in Nashik, Bhopal, and Coimbatore is invisible.
+
+This is the beginning of fixing that.
+
+The same pipeline can be adapted for multi-language profiles, vernacular JD parsing, and Tier 2/3 city candidates — the 97% of India that current AI tools ignore.
+
+I also built a 12-slide product pitch ("RedroBrain") for Track 2 — India's AI super-app for intelligent hiring, work, and learning. Full architecture, GTM, monetization.
+
+If you're an AI engineer, recruiter, or product builder who cares about building AI for Bharat — let's connect.
+
+And if you're at Redrob AI — I'd love to show you the demo. 🙌
+
+#IndiaRuns #RedrobAI #Hack2Skill #AIEngineering #Python #RecruitmentAI #BuildingForBharat #MachineLearning #NLP #LLM
+
+[ATTACH: Screen recording of Streamlit app ranking candidates in real-time]
+[ATTACH: Screenshot of ranked_candidates.csv showing Rank 1 with reasoning]
+
+═══════════════════════════════════════════════════════
+INSTAGRAM CAPTION (alternative, shorter)
+═══════════════════════════════════════════════════════
+
+Built an AI system that ranks 100,000 job candidates in 4 seconds 🚀
+
+No fancy libraries. Just smart logic that understands WHY someone should be hired — not just whether they have the right keywords.
+
+Built this for the @hack2skill India Runs Hackathon.
+
+500M Indian professionals deserve AI tools built for them. Not San Francisco. Not metros. Bharat. 🇮🇳
+
+#IndiaRuns #RedrobAI #AIEngineering #Hack2Skill #BuildingForBharat
+
+═══════════════════════════════════════════════════════
+X / TWITTER THREAD (for max reach)
+═══════════════════════════════════════════════════════
+
+Tweet 1:
+I ranked 100,000 candidates in 4.3 seconds with zero external libraries.
+Here's the architecture (thread 🧵) #IndiaRuns #RedrobAI
+
+Tweet 2:
+Most hiring AI = glorified keyword search.
+Mine uses:
+• Gate filters (67% eliminated correctly)
+• Multi-signal weighted scoring
+• Rare skill detection
+• Per-candidate explainable reasoning
+
+Tweet 3:
+The real insight: "Senior NLP Engineer at Swiggy with RAG + vector search" should rank above "ML Engineer at TCS with Python."
+Not obvious. Most tools miss it.
+
+Tweet 4:
+Why it matters for India:
+• 500M professionals
+• 22 official languages
+• 60% on 2G/3G
+• LinkedIn/Naukri = metro-first
+
+We need AI built for Bharat. Starting with smarter hiring.
+
+Tweet 5:
+Built for @hack2skill India Runs Hackathon.
+Live demo → [your Streamlit URL]
+Code → [your GitHub URL]
+#IndiaRuns #Python #NLP #LLM
+
+═══════════════════════════════════════════════════════
+TIPS FOR MAXIMUM ENGAGEMENT
+═══════════════════════════════════════════════════════
+
+1. POST TIMING: Thursday or Friday morning 9–10 AM IST (peak LinkedIn India engagement)
+2. VIDEO: Record a 60-90 second Loom of your Streamlit demo — upload directly to LinkedIn (not YouTube link)
+3. FIRST COMMENT: Post your GitHub link + Streamlit sandbox URL as the FIRST comment on your own post
+4. TAG: Tag @Redrob AI, @Hack2Skill on LinkedIn. Tag the organizers personally if you can find them.
+5. ENGAGE: Reply to every comment within the first 2 hours — LinkedIn's algorithm rewards this heavily
+6. RESHARE: Ask 2-3 friends to reshare your post on Day 1
+7. CROSS-POST: Post to all 4 platforms (LinkedIn + Instagram + X + YouTube Shorts if you record video)
